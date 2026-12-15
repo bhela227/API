@@ -1,17 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-14T12:43:12 PST" name="Default suite" finished-at="2026-12-14T12:43:15 PST" duration-ms="2124">
+  <suite started-at="2026-12-14T21:36:47 PST" name="Default suite" finished-at="2026-12-14T21:36:51 PST" duration-ms="4073">
     <groups>
     </groups>
-    <test started-at="2026-12-14T12:43:12 PST" name="Default test" finished-at="2026-12-14T12:43:15 PST" duration-ms="2124">
-      <class name="pojo.SerializationMapDemo">
-        <test-method signature="serializationMapPOST()[pri:0, instance:pojo.SerializationMapDemo@3427b02d]" started-at="2026-12-14T12:43:12 PST" name="serializationMapPOST" finished-at="2026-12-14T12:43:15 PST" duration-ms="2082" status="PASS">
+    <test started-at="2026-12-14T21:36:47 PST" name="Default test" finished-at="2026-12-14T21:36:51 PST" duration-ms="4073">
+      <class name="pojo.DeSerializationDemo">
+        <test-method signature="getAccessToken(org.testng.ITestContext)[pri:0, instance:pojo.DeSerializationDemo@3c407114]" started-at="2026-12-14T21:36:47 PST" name="getAccessToken" finished-at="2026-12-14T21:36:50 PST" duration-ms="3510" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@544fa968]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- serializationMapPOST -->
-      </class> <!-- pojo.SerializationMapDemo -->
+        </test-method> <!-- getAccessToken -->
+        <test-method signature="responseToPojo(org.testng.ITestContext)[pri:0, instance:pojo.DeSerializationDemo@3c407114]" started-at="2026-12-14T21:36:50 PST" name="responseToPojo" finished-at="2026-12-14T21:36:51 PST" depends-on-methods="pojo.DeSerializationDemo.getAccessToken" duration-ms="525" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@544fa968]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- responseToPojo -->
+      </class> <!-- pojo.DeSerializationDemo -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
