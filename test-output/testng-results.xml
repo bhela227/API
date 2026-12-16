@@ -1,35 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-14T21:36:47 PST" name="Default suite" finished-at="2026-12-14T21:36:51 PST" duration-ms="4073">
+  <suite started-at="2026-12-15T14:00:23 PST" name="Default suite" finished-at="2026-12-15T14:00:25 PST" duration-ms="2369">
     <groups>
     </groups>
-    <test started-at="2026-12-14T21:36:47 PST" name="Default test" finished-at="2026-12-14T21:36:51 PST" duration-ms="4073">
-      <class name="pojo.DeSerializationDemo">
-        <test-method signature="getAccessToken(org.testng.ITestContext)[pri:0, instance:pojo.DeSerializationDemo@3c407114]" started-at="2026-12-14T21:36:47 PST" name="getAccessToken" finished-at="2026-12-14T21:36:50 PST" duration-ms="3510" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@544fa968]]>
-              </value>
-            </param>
-          </params>
+    <test started-at="2026-12-15T14:00:23 PST" name="Default test" finished-at="2026-12-15T14:00:25 PST" duration-ms="2369">
+      <class name="apple.TestBook">
+        <test-method signature="postBook()[pri:0, instance:apple.TestBook@2ef3eef9]" started-at="2026-12-15T14:00:23 PST" name="postBook" finished-at="2026-12-15T14:00:25 PST" duration-ms="2332" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getAccessToken -->
-        <test-method signature="responseToPojo(org.testng.ITestContext)[pri:0, instance:pojo.DeSerializationDemo@3c407114]" started-at="2026-12-14T21:36:50 PST" name="responseToPojo" finished-at="2026-12-14T21:36:51 PST" depends-on-methods="pojo.DeSerializationDemo.getAccessToken" duration-ms="525" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@544fa968]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- responseToPojo -->
-      </class> <!-- pojo.DeSerializationDemo -->
+        </test-method> <!-- postBook -->
+      </class> <!-- apple.TestBook -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

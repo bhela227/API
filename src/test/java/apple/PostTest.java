@@ -15,7 +15,8 @@ public class PostTest {
 	@Test (enabled = false)
 	public void addBook() {
 		String payload = LibraryPayload.get_POST_Payload();	
-		String baseURI = "http://216.10.245.166";
+		//String baseURI = "http://216.10.245.166";
+		String baseURI = "https://rahulshettyacademy.com";
 		String resourse = "Library/Addbook.php";
 		String response =
 		given().log().all().baseUri(baseURI).header("Content-Type","application/json").body(payload)

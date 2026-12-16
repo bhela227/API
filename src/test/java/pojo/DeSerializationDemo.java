@@ -22,9 +22,12 @@ public class DeSerializationDemo {
 		String grant_type = "client_credentials";
 		String scope = "trust";
 
-		String response = given().baseUri(baseUri).formParam("client_id", client_id)
+		String response = 
+				
+				given().baseUri(baseUri).formParam("client_id", client_id)
 				.formParam("client_secret", client_secret).formParam("grant_type", grant_type).formParam("scope", scope)
-				.when().post(resourse).then().log().all().extract().asString();
+				.when().post(resourse)
+				.then().log().all().extract().asString();
 
 		JsonPath jp = new JsonPath(response);
 
@@ -43,7 +46,8 @@ public class DeSerializationDemo {
 		String resourse = "https://rahulshettyacademy.com/oauthapi/getCourseDetails";
 		String access_token = (String) context.getAttribute("token");
 
-		BasePojo response = given().baseUri(baseUri).queryParam("access_token", access_token).when().get(resourse)
+		BasePojo response = given().baseUri(baseUri).queryParam("access_token", access_token)
+				.when().get(resourse)
 				.then().log().all().extract().as(BasePojo.class);
 
 		String instructor = response.getInstructor();

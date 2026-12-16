@@ -60,7 +60,6 @@ public class PostOauthDemo {
 		.when().get(resourse)
 		.then().log().all().statusCode(401).extract().asString();
 		
-		
 		System.out.println("get response: "+ response);
 		
 	}

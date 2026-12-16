@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="oauth.Oauth_Pojo_Test">
+      <class name="apple.TestBook">
         <methods>
-          <include name="getOauthAccessToken"/>
-          <include name="getRequest" invocation-numbers="0"/>
+          <include name="postBook"/>
         </methods>
-      </class> <!-- oauth.Oauth_Pojo_Test -->
+      </class> <!-- apple.TestBook -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
